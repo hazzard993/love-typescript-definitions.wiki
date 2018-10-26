@@ -29,17 +29,29 @@ If your file system looks like this:
     * `tsconfig.json`
 
 You can write your `tsconfig.json` file like the following:
+
 ```js
 {
-	"compilerOptions": {
-		"baseUrl": ".",     // so require(...) knows what to do
-		"noLib": true       // prevents the use of non-lua libraries
-	},
-	"files": [
-		"main.ts"           // you can swap this out with *.ts later when more files are made
-	]
-	"include": [
-		"../love-typescript-definitions/include/*.d.ts"
-	]
+    "compilerOptions": {
+        "baseUrl": ".",     // so require(...) knows what to do
+        "noLib": true       // prevents the use of non-lua libraries
+    },
+    "files": [
+        "main.ts"           // you can swap this out with *.ts later when more files are made
+    ]
+    "include": [
+        "../love-typescript-definitions/include/*.d.ts"
+    ]
 }
 ```
+
+Now you can get started with your project!
+Callbacks are a bit roundabout at the moment.
+
+```ts
+// main.ts
+love.update = function(delta: number) {
+    love.graphics.print("Hello World", 0, 0);
+}
+```
+Compile with `tstl main.ts`.
