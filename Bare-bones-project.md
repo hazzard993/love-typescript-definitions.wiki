@@ -28,6 +28,10 @@ If your file system looks like this:
     * `main.ts`
     * `tsconfig.json`
 
+
+***
+
+
 You can write your `tsconfig.json` file like the following:
 
 ```js
