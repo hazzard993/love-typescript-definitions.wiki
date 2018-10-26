@@ -58,4 +58,4 @@ love.update = function(delta: number) {
     love.graphics.print("Hello World", 0, 0);
 }
 ```
-Compile with `tstl main.ts`.
+Compile with `tstl -p tsconfig.json`.
