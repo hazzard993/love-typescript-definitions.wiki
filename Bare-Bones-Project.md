@@ -46,7 +46,7 @@ Let's re-create [LÖVE 2D's Hello World](https://love2d.org/#examples)!
 
 ```ts
 // main.ts
-love.draw = (delta: number) => {
+love.draw = () => {
     love.graphics.print("Hello World", 400, 300);
 }
 ```
