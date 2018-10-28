@@ -37,14 +37,14 @@ You can write your `tsconfig.json` file like the following:
 ```js
 {
     "compilerOptions": {
-        "baseUrl": ".",     // so require(...) knows what to do
-        "noLib": true       // prevents the use of non-lua libraries
+        "baseUrl": ".",     // For resolving require(...) paths
+        "noLib": true       // Prevents the use and auto-complete suggestions of non-lua libraries
     },
     "files": [
-        "main.ts"           // you can swap this out with *.ts later when more files are made
+        "main.ts"           // You can swap this out with *.ts later when more files are made
     ]
     "include": [
-        "../love-typescript-definitions/include/*.d.ts"
+        "../love-typescript-definitions/include/*.d.ts"        // Definitions for LÖVE 2D
     ]
 }
 ```
