@@ -24,14 +24,16 @@ Consider the following setup for your `tsconfig.json` file.
 ```js
 {
     "compilerOptions": {
-        //"baseUrl": ".",		// For resolving require(...) paths? More info needed
-        "noLib": true			// Prevents the use of auto-complete suggestions from non-lua libraries
+        "baseUrl": ".",         // For resolving require(...) paths
+        "noLib": true,          // Prevents the use and auto-complete suggestions from non-lua libraries
+        "outDir": "lua"         // Output lua files to a directory named outDir
     },
     "files": [
-        "main.ts"           	// main.ts becomes a target file for compilation to .lua
-    ]
+        "main.ts"               // Array of target files ready to be compiled to .lua
+    ],
     "include": [
-        "../love-typescript-definitions/include/*.d.ts"    	// Definitions for LÖVE 2D
+        // Definitions for LÖVE 2D, LuaJIT and Lua
+        "../love-typescript-definitions/include/*.d.ts"
     ]
 }
 ```
