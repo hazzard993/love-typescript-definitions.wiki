@@ -3,7 +3,7 @@ Using package control, install the [Typescript package](https://packagecontrol.i
 
 This allows Sublime to provide language services for Sublime!
 
-![Showing description](https://imgur.com/ZdHiEsP)
+![Showing description](https://i.imgur.com/ZdHiEsP.png)
 
 # VS Code
 Visual Studio Code's Typescript features remain more updated than Sublime's.
