@@ -42,14 +42,14 @@ If you want more details about a `tsconfig.json` file, you can review [the schem
 
 Now you can get started with your project!
 
-Let's re-create LÖVE 2D's Hello World!
+Let's re-create [LÖVE 2D's Hello World](https://love2d.org/#examples)!
 
 ```ts
 // main.ts
-love.update = function(delta: number) {
-    love.graphics.print("Hello World", 0, 0);
+love.draw = (delta: number) => {
+    love.graphics.print("Hello World", 400, 300);
 }
 ```
 Compile with `tstl -p tsconfig.json` and then run it with LÖVE. You can use `lovec .`.
 
-See [Editors](https://github.com/hazzard993/love-typescript-definitions/wiki/Editors) for editor information.
+Next, see [Editors](https://github.com/hazzard993/love-typescript-definitions/wiki/Editors). The packages surrounding Typescript, when utilised, are very beneficial.
