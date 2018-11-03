@@ -25,16 +25,17 @@ Consider the following setup for your `tsconfig.json` file.
 {
     "compilerOptions": {
         "baseUrl": ".",         // For resolving require(...) paths
-        "noLib": true,          // Prevents the use and auto-complete suggestions from non-lua libraries
-        "outDir": "lua"         // Output lua files to a directory named outDir
+        "noLib": true,          // Prevents auto-complete suggestions from non-lua libraries
+        "outDir": "lua"         // Output lua files to a directory named lua
     },
     "files": [
-        "main.ts"               // Array of target files ready to be compiled to .lua
+        "main.ts"               // Can be given more .ts files as your project grows
     ],
     "include": [
-        // Definitions for LÖVE 2D, LuaJIT and Lua
+        // !!! Definitions for LÖVE 2D, LuaJIT and Lua
         "../love-typescript-definitions/include/*.d.ts"
-    ]
+    ],
+    "luaTarget": "JIT"          // LÖVE 2D uses LuaJIT, tstl will be considerate of LuaJIT's environment
 }
 ```
 
@@ -51,5 +52,3 @@ love.draw = () => {
 }
 ```
 Compile with `tstl -p tsconfig.json` and then run it with LÖVE. You can use `lovec .`.
-
-Next, see [Editors](https://github.com/hazzard993/love-typescript-definitions/wiki/Editors). The packages surrounding Typescript, when utilised, are very beneficial.
