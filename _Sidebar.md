@@ -1,6 +1,8 @@
+**Getting Started**
+* [Project Setup](https://github.com/hazzard993/love-typescript-definitions/wiki/Project-Setup)
+
 **LÖVE 2D Definitions**
 
-* [Project Setup](https://github.com/hazzard993/love-typescript-definitions/wiki/Project-Setup)
 * love
 * LuaJIT FFI (WIP)
 * lua-enet (WIP)
