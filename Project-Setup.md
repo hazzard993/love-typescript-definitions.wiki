@@ -28,12 +28,15 @@ Consider the following setup for your `tsconfig.json` file.
         "noLib": true,          // Prevents auto-complete suggestions from non-lua libraries
         "outDir": "lua"         // Output lua files to a directory named lua
     },
-    "files": [
-        "main.ts"               // Can be given more .ts files as your project grows
-    ],
     "include": [
-        // !!! Definitions for LÖVE 2D, LuaJIT and Lua
-        "../love-typescript-definitions/include/*.d.ts"
+
+        // the definition files from this repo
+        "../love-typescript-definitions/include/*.d.ts",
+        
+        // any file ending in ts within the current directory is targeted for transpilation
+        // except d.ts files
+        "*.ts",
+
     ],
     "luaTarget": "JIT"          // LÖVE 2D uses LuaJIT, tstl will be considerate of LuaJIT's environment
 }
