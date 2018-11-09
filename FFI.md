@@ -1,0 +1,1 @@
+There is potential to document features from [ffi](http://luajit.org/ext_ffi.html).
