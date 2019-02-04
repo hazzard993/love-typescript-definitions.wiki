@@ -1,5 +1,5 @@
 **Getting Started**
-* [Project Setup](https://github.com/hazzard993/love-typescript-definitions/wiki/Project-Setup)
+* [Getting Started](https://github.com/hazzard993/love-typescript-definitions/wiki/Getting-Started)
 
 **LÖVE 2D Definitions**
 
