@@ -1,6 +1,3 @@
-
-### Using NPM
-
 NPM allows collaborators to more easily build and run your project.
 
 They can use the following commands:
