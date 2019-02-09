@@ -11,11 +11,11 @@ npm run build   # Transpile ts to lua
 npm run run     # Start the game, (love command must be available)
 ```
 
-Check out the `scripts` and `dependencies` sections of your `package.json` they should be somewhere within that file.
-
 Using `npm i typescript-to-lua` will add `typescript-to-lua` as a dependency to your project (for `npm install`).
 
-Adding those `build` and `run` scripts to your `package.json` will allow `npm run build` and `npm run run` to be used.
+Check out the `scripts` and `dependencies` sections of your `package.json`.
+
+See the below JSON as well.
 
 ```json
 {
@@ -33,3 +33,5 @@ Adding those `build` and `run` scripts to your `package.json` will allow `npm ru
 
 }
 ```
+
+Adding those `build` and `run` scripts to your `package.json` will allow `npm run build` and `npm run run` to be used to transpile and run your game.
