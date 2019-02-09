@@ -32,3 +32,5 @@ See the below JSON as well.
 ```
 
 Adding those `build` and `run` scripts to your `package.json` will allow `npm run build` and `npm run run` to be used to transpile and run your game.
+
+After this setup, you should not have to commit `node_modules`, collaborators instead would use `npm install` to get the dependencies they need.
