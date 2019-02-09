@@ -12,7 +12,7 @@
 
 **TypeScript and Lua**
 
-* [Classes, Interfaces and OOP](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#oop)
+* [Classes](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#classes)
 * [Multi-Return / vararg](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#vararg--spread-operator)
 * [Arrays](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#arrays)
 * [Modules](https://github.com/hazzard993/love-typescript-definitions/wiki/Modules)
