@@ -1,57 +1,52 @@
-```bash
-# Get typescript-to-lua
-npm install -g typescript-to-lua
+## Dependencies
+- [NodeJS](https://nodejs.org/en/download/) for the `npm` command
 
-# Get your definitions (clone or download and extract an archive from releases)
-git clone https://github.com/hazzard993/love-typescript-definitions.git
+## Setup
+
+**package.json**
+
+Initialize a `package.json` file and install these definitions.
+
+```sh
+npm init
+npm i love-typescript-definitions
 ```
 
-# Configuring
+**tsconfig.json**
 
-## Include
-This repo has the following structure:
-* `love-typescript-definitions/`
-    * `include/`
+Create a `tsconfig.json` file with the following contents:
 
-`include/` is a directory that must be included as definitions for your project.
-
-This is specified either on command line or within a file named `tsconfig.json` (you usually create this in your project's directory).
-
-## Creating tsconfig.json
-By creating a `tsconfig.json` file, editors can utilise information within it to give you auto-complete suggestions and highlight issues with your code. The options within it could also be specified via command line.
-
-Consider the following setup for your `tsconfig.json` file.
-```js
+```json
 {
     "compilerOptions": {
-        "baseUrl": ".",         // For resolving require(...) paths
-        "noLib": true,          // Prevents auto-complete suggestions from non-lua libraries
-        "outDir": "lua"         // Output lua files to a directory named lua
+        "types": ["love-typescript-definitions"]
     },
-    "include": [
-
-        // the definition files from this repo
-        "../love-typescript-definitions/include/*.d.ts",
-        
-        // any file ending in ts within the current directory is targeted for transpilation
-        // except d.ts files
-        "*.ts",
-
-    ],
-    "luaTarget": "JIT"          // LÖVE 2D uses LuaJIT, tstl will be considerate of LuaJIT's environment
+    "luaTarget": "JIT"
 }
 ```
 
-If you want more details about a `tsconfig.json` file, you can review [the schema](http://json.schemastore.org/tsconfig) and [tstl's compiler option information](https://github.com/Perryvw/TypescriptToLua/wiki/Limitations#config--compileroptions).
+LÖVE 2D's definitions are now available!
 
-Now you can get started with your project!
+**main.ts**
 
-Let's re-create [LÖVE 2D's Hello World](https://love2d.org/#examples)!
+LÖVE 2D projects need a `main.lua`. A `main.ts` file will transpile to a `main.lua` file.
+
+This is how you'd write a hello world application in TypeScript for LÖVE 2D.
 
 ```ts
-// main.ts
-love.draw = () => {
+love.draw = function() {
     love.graphics.print("Hello World", 400, 300);
 }
 ```
-Compile with `tstl -p tsconfig.json` and then run it with LÖVE. You can use `lovec .`.
+
+## Transpiling and Running
+
+### Using TypescriptToLua
+
+```sh
+npm i -g typescript-to-lua      # for tstl command
+tstl -p tsconfig.json           # transpile ts to lua
+love .                          # start up LÖVE 2D
+```
+
+See [NPM Setup](https://github.com/hazzard993/love-typescript-definitions/wiki/NPM-Setup) for a better and more collaborative way to set up your project using `package.json`.
