@@ -1,51 +1,35 @@
-## Dependencies
-- [NodeJS](https://nodejs.org/en/download/) for the `npm` command
 
-## Setup
+### Using NPM
 
-**package.json**
+NPM allows collaborators to more easily build and run your project.
 
-Initialize a `package.json` and install these definitions.
-```
-npm init
-npm i love-typescript-definitions
-```
-
-**tsconfig.json**
-
-Create a `tsconfig.json` file with the following contents:
-
-```
-{
-    "compilerOptions": {
-        "types": ["love-typescript-definitions"]
-    },
-    "luaTarget": "JIT"
-}
-```
-
-LÖVE 2D's definitions are now available!
-
-**main.ts**
-
-LÖVE 2D projects need a `main.lua`. A `main.ts` file will transpile to a `main.lua` file.
-
-This is how you'd write a hello world application in TypeScript for LÖVE 2D.
-
-```ts
-love.draw = function() {
-    love.graphics.print("Hello World", 400, 300);
-}
-```
-
-## Transpiling and Running
-
-### Using TypescriptToLua
+They can use the following commands:
 
 ```sh
-npm i -g typescript-to-lua      # for tstl command
-tstl -p tsconfig.json           # transpile ts to lua
-love .                          # start up LÖVE 2D
+npm install     # Install project's dependencies
+npm run build   # Transpile ts to lua
+npm run run     # Start the game, (love command must be available)
 ```
 
-See [NPM Setup](https://github.com/hazzard993/love-typescript-definitions/wiki/NPM-Setup) for a more collaborative way to set up your `project.json` file for installing, building and running your project.
+Check out the `scripts` and `dependencies` sections of your `package.json` they should be somewhere within that file.
+
+Using `npm i typescript-to-lua` will add `typescript-to-lua` as a dependency to your project (for `npm install`).
+
+Adding those `build` and `run` scripts to your `package.json` will allow `npm run build` and `npm run run` to be used.
+
+```json
+{
+
+  "scripts": {
+    "build": "tstl -p tsconfig.json",
+    "run": "love .",
+
+  },
+
+  "dependencies": {
+    "love-typescript-definitions": "^0.4.2",
+    "typescript-to-lua": "^0.14.1"
+  }
+
+}
+```
