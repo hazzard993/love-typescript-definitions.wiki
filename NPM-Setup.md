@@ -1,6 +1,6 @@
 NPM allows collaborators to more easily build and run your project.
 
-They can use the following commands:
+After following the guide below, anyone working on your project with access to the `npm` command will be able to run the following commands:
 
 ```sh
 npm install     # Install project's dependencies
