@@ -1,6 +1,6 @@
 **Getting Started**
-* [Getting Started](https://github.com/hazzard993/love-typescript-definitions/wiki/Getting-Started)
-* [NPM Setup](https://github.com/hazzard993/love-typescript-definitions/wiki/NPM-Setup)
+* [Getting Started](https://github.com/hazzard993/love-typescript-definitions/wiki/Getting-Started), building and running
+* [NPM Setup](https://github.com/hazzard993/love-typescript-definitions/wiki/NPM-Setup), preferred building and running
 
 **LÖVE 2D Definitions**
 
