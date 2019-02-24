@@ -19,9 +19,14 @@ Create a `tsconfig.json` file with the following contents:
 ```json
 {
     "compilerOptions": {
-        "types": ["love-typescript-definitions"]
-    },
-    "luaTarget": "JIT"
+        "lib": [
+            "es6"
+        ],
+        "types": [
+            "types-lua/luajit",
+            "love-typescript-definitions"
+        ]
+    }
 }
 ```
 
