@@ -23,7 +23,7 @@ Create a `tsconfig.json` file with the following contents:
             "es6"
         ],
         "types": [
-            "types-lua/luajit",
+            "lua-types/luajit",
             "love-typescript-definitions"
         ]
     }
