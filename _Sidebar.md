@@ -6,10 +6,10 @@
 
 * [Classes](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#classes)
 * [Multi-Return / vararg](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#vararg--spread-operator)
-* [Iterations](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations)
-    * [Iterating over key/value pairs](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations#user-content-iterate-through-an-objects-keys-and-values)
-    * [Iterating over an array](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations#user-content-iterate-over-an-array)
-    * [Iterating over a coroutine](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations#user-content-iterate-over-a-coroutine)
+* [Iterating](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations)
+    * [key/value pairs](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations#user-content-iterate-through-an-objects-keys-and-values)
+    * [arrays](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations#user-content-iterate-over-an-array)
+    * [coroutines](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations#user-content-iterate-over-a-coroutine)
 * [Arrays](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#arrays)
 * [Modules](https://github.com/hazzard993/love-typescript-definitions/wiki/Modules)
 
