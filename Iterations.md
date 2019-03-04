@@ -1,6 +1,6 @@
 Object and array iteration in TypeScript.
 
-**Iterate through an object's keys and values**
+### Iterate through an object's keys and values
 
 ```ts
 let object = { x: 0, y: 0 };
@@ -10,7 +10,7 @@ for (const key in object) {
 }
 ```
 
-**Iterate over an array**
+### Iterate over an array
 
 ```ts
 let array = [0, 1, 2];
@@ -30,7 +30,7 @@ array.filter(num => print(num));
 
 > The latter option uses LuaLibs
 
-**Iterate over a coroutine**
+### Iterate over a coroutine
 
 > Be sure not to name your coroutine "coroutine"
 
