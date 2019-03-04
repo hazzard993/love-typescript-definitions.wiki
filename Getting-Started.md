@@ -3,7 +3,9 @@
 
 **Setup**
 
-Initialize a `package.json` file (`npm init -y`) and install these definitions (`npm i love-typescript-definitions`).
+Initialize a `package.json` file (`npm init -y`) and install these definitions
+
+(`npm i love-typescript-definitions`).
 
 Create a `tsconfig.json` file with the following contents:
 
