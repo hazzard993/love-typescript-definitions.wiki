@@ -1,18 +1,9 @@
-## Dependencies
+**Dependencies**
 - [NodeJS](https://nodejs.org/en/download/) for the `npm` command
 
-## Setup
+**Setup**
 
-**package.json**
-
-Initialize a `package.json` file and install these definitions.
-
-```sh
-npm init
-npm i love-typescript-definitions
-```
-
-**tsconfig.json**
+Initialize a `package.json` file (`npm init -y`) and install these definitions (`npm i love-typescript-definitions`).
 
 Create a `tsconfig.json` file with the following contents:
 
@@ -23,7 +14,7 @@ Create a `tsconfig.json` file with the following contents:
             "es6"
         ],
         "types": [
-            "lua-types/luajit",
+            "lua-types/jit",
             "love-typescript-definitions"
         ]
     }
@@ -32,11 +23,9 @@ Create a `tsconfig.json` file with the following contents:
 
 LÖVE 2D's definitions are now available!
 
-**main.ts**
+Now you can create a `main.ts` file and use them.
 
-LÖVE 2D projects need a `main.lua`. A `main.ts` file will transpile to a `main.lua` file.
-
-This is how you'd write a hello world application in TypeScript for LÖVE 2D.
+Here is some code for a hello world application in TypeScript for LÖVE 2D.
 
 ```ts
 love.draw = function() {
@@ -44,13 +33,13 @@ love.draw = function() {
 }
 ```
 
-## Transpiling and Running
+**Transpiling and Running**
 
-### Using TypescriptToLua
+Using TypescriptToLua, you can use these commands.
 
 ```sh
-npm i -g typescript-to-lua      # for tstl command
-tstl -p tsconfig.json           # transpile ts to lua
+npm i -g typescript-to-lua      # installing tstl
+tstl -p tsconfig.json           # transpile main.ts to main.lua
 love .                          # start up LÖVE 2D
 ```
 
