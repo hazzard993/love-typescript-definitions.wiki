@@ -1,5 +1,3 @@
-# tsconfig.json
-
 > Used to let TypeScript know what you're doing and get TypeScriptToLua to do what you want
 
 ```json
