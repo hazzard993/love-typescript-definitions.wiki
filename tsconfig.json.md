@@ -4,9 +4,14 @@
 {
     "compilerOptions": {
         "lib": ["es2017"],
-        "strict": true
+        "strict": true,
+        "outDir": "game",
+        "rootDir": "src"
     },
-    "types": [],
+    "types": [
+        "love-typescript-definitions",
+        "lua-types/jit"
+    ],
     "luaTarget": "JIT",
 }
 ```
@@ -19,3 +24,13 @@
 | _lib_ | _Typings_ | Describes, to TypeScript, what environmental definitions exist |
 | _types_ | _Typings_  | A list of paths to the declarations you wish to use |
 | _strict_ | _Typings_  | Enables a collection of strict rules |
+
+Other more confusing options
+
+| Option | Effects | Description |
+| - | - | - |
+| _baseUrl_ | _Typings + Output Lua_ | The directory where non-relative module paths resolve |
+
+## Relevant Links
+- [tsconfig.json](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html) tsconfig.json's general info
+- [Compiler Options](https://www.typescriptlang.org/docs/handbook/compiler-options.html) (can be placed in tsconfigs)
