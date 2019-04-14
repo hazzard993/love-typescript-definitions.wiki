@@ -2,7 +2,7 @@ Welcome to the love-typescript-definitions wiki!
 
 This wiki is made for LÖVE 2D's users.
 
-For information regarding tsconfig files see [tsconfig.json](../tsconfig.json).
+For information regarding tsconfig files see [tsconfig.json](tsconfig.json).
 
 See [Getting Started](https://github.com/hazzard993/love-typescript-definitions/wiki/Getting-Started) to make a new project.
 
