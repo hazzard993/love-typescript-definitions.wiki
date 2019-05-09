@@ -26,7 +26,7 @@ After that you're ready to start writing TypeScript!
 
 Use `npm run build` to build your project and `npm start` to run it! (See <a href="./package.json">package.json<a/> and <a href="./tsconfig.json">tsconfig.json<a/> for how to set that up).
 
-If you want to get started right run the commands below to download a skeleton project to start off ([love-typescript-boilerplate](https://github.com/hazzard993/love-typescript-boilerplate)).
+If you want to get started right away run the commands below to download a skeleton project to start off ([love-typescript-boilerplate](https://github.com/hazzard993/love-typescript-boilerplate)).
 ```
 git clone https://github.com/hazzard993/love-typescript-boilerplate my-project
 cd my-project
