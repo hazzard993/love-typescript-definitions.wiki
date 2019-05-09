@@ -1,4 +1,4 @@
-> Used to let TypeScript know what you're doing and get TypeScriptToLua to do what you want
+This file is used to let TypeScript know what you're doing and get TypeScriptToLua to do what you want
 
 ```json
 {
@@ -6,13 +6,15 @@
         "lib": ["es2017"],
         "strict": true,
         "outDir": "game",
-        "rootDir": "src"
+        "rootDir": "src",
+        "types": [
+            "love-typescript-definitions",
+            "lua-types/jit"
+        ]
     },
-    "types": [
-        "love-typescript-definitions",
-        "lua-types/jit"
-    ],
-    "luaTarget": "JIT",
+    "tstl": {
+        "luaTarget": "JIT"
+    }
 }
 ```
 
