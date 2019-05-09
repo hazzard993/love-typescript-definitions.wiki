@@ -6,7 +6,7 @@
     * [tsconfig.json](https://github.com/hazzard993/love-typescript-definitions/wiki/tsconfig.json)
 * [NPM Setup](https://github.com/hazzard993/love-typescript-definitions/wiki/NPM-Setup) preferred building and running
 
-**TypeScript and Lua**
+**Writing TypeScript for LÖVE 2D**
 
 * [Classes](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#classes)
 * [Multi-Return / vararg](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#vararg--spread-operator)
