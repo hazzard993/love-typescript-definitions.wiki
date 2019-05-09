@@ -1,5 +1,7 @@
 **Getting Started**
 * [Getting Started](https://github.com/hazzard993/love-typescript-definitions/wiki/Getting-Started) building and running
+    * [package.json](https://github.com/hazzard993/love-typescript-definitions/wiki/package.json) for _npm_ commands
+    * [tsconfig.json](https://github.com/hazzard993/love-typescript-definitions/wiki/tsconfig.json) for TypeScript configuration
 * [NPM Setup](https://github.com/hazzard993/love-typescript-definitions/wiki/NPM-Setup) preferred building and running
 
 **TypeScript and Lua**
