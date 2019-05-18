@@ -24,7 +24,7 @@ This typing information can be used for parameters too.
 **A function that requires a shader that accepts a "time" variable**
 
 ```ts
-function applyShaderWithTime(shader: Shader<{time: [number]}) {
+function applyShaderWithTime(shader: Shader<{time: [number]}>) {
     shader.send("time", 0);
     love.graphics.setShader(shader);
 }
