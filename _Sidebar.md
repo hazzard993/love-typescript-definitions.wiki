@@ -9,6 +9,7 @@
 **Writing TypeScript for LÖVE 2D**
 
 * [Classes](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#classes)
+* [Type Safe Shaders](Type-Safe-Shaders)
 * [Multi-Return / vararg](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#vararg--spread-operator)
 * [Iterating](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations)
     * [key/value pairs](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations#user-content-iterate-through-an-objects-keys-and-values)
