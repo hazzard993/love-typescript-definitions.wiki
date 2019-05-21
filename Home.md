@@ -8,19 +8,20 @@ npm install -D typescript-to-lua lua-types love-typescript-definitions
 
 And create the following files...
 
+**package.json**
+- `npm init` - Creates this file
+- `npm install` - Installs this project's dependencies
+- `npm start` - Runs this project (will need to be configured in json)
 
-<dl>
-    <dt>package.json</dt>
-    <dd>npm init - Creates this file</dd>
-    <dd>npm install - Installs this project's dependencies</dd>
-    <dd>npm start - Runs this project (will need to be configured in json)</dd>
-    <dd>See <a href="./package.json">package.json<a/> for configuration information</dd>
-    <dt>tsconfig.json</dt>
-    <dd>TypeScript configuration</dd>
-    <dd>See <a href="./tsconfig.json">tsconfig.json<a/> for more information including how to make this</dd>
-    <dt>src/main.ts</dt>
-    <dd>Will be transpiled to main.lua. LÖVE 2D will need that!</dd>
-</dl>
+See [package.json](package.json) for configuration information.
+
+**tsconfig.json**
+- TypeScript configuration
+
+See [tsconfig.json](tsconfig.json) for more information including how to make this
+
+**main.ts**
+- Will be transpiled to main.lua. LÖVE 2D will need that!
 
 After that you're ready to start writing TypeScript!
 
