@@ -18,11 +18,3 @@
 * [Arrays](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#arrays)
 * [Modules](https://github.com/hazzard993/love-typescript-definitions/wiki/Modules)
 * [Require Paths](https://github.com/hazzard993/love-typescript-definitions/wiki/Require-Paths)
-
-**LÖVE 2D Definitions**
-
-* [love](https://github.com/hazzard993/love-typescript-definitions/wiki/Using-L%C3%96VE-2D's-definitions)
-* LuaJIT FFI (WIP)
-* lua-enet (WIP)
-* luasocket (WIP)
-* utf8 (WIP)
