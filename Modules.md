@@ -32,3 +32,15 @@ import * as mod from "./module";
 ```ts
 import * as mod from "./lib/lib";
 ```
+
+**Export Statements**
+
+Export statements must be used to provide members from a file to another module. This is usually done by putting `export` in front of a declaration.
+
+```ts
+export class Player {}
+```
+
+```ts
+import { Player } from "./module";
+```
