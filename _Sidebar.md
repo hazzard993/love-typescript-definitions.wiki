@@ -9,7 +9,7 @@
 
 * [Classes](Classes)
 * [Type Safe Shaders](Type-Safe-Shaders)
-* [Multi-Return / vararg](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#vararg--spread-operator)
+* [Returning Multiple Values](Returning-Multiple-Values)
 * [Arrays](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#arrays)
 * [Modules](https://github.com/hazzard993/love-typescript-definitions/wiki/Modules)
 * [Using Json](Using-JSON)
