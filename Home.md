@@ -2,7 +2,9 @@ Welcome to the Wiki!
 
 For clarification, to get everything installed for developing a LÖVE 2D project in TypeScript you'll need to install the following items to a new directory.
 
-```
+```sh
+yarn add -D typescript-to-lua lua-types love-typescript-definitions
+# or
 npm install -D typescript-to-lua lua-types love-typescript-definitions
 ```
 
