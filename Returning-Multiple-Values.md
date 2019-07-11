@@ -26,7 +26,7 @@ function object() {
 const { a, b } = object();
 ```
 
-TypeScriptToLua has a a relevant directive in case you want multi value returning functions, `@tupleReturn`. This specifies that something callable returns multiple values at once.
+TypeScriptToLua has a relevant directive in case you want multi value returning functions, `@tupleReturn`. This specifies that something callable returns multiple values at once.
 
 This **needs** to be used in Lua declarations so TypeScriptToLua understands that a function returns multiple values. But this directive can also be used in implemented code to prevent an actual table from being returned.
 
