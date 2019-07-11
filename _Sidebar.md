@@ -11,14 +11,16 @@
 * [Classes](Classes)
 * [Type Safe Shaders](Type-Safe-Shaders)
 * [Multi-Return / vararg](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#vararg--spread-operator)
-* [Iterating](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations)
-    * [key/value pairs](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations#user-content-iterate-through-an-objects-keys-and-values)
-    * [arrays](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations#user-content-iterate-over-an-array)
-    * [coroutines](https://github.com/hazzard993/love-typescript-definitions/wiki/Iterations#user-content-iterate-over-a-coroutine)
 * [Arrays](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#arrays)
 * [Modules](https://github.com/hazzard993/love-typescript-definitions/wiki/Modules)
-* [Require Paths](https://github.com/hazzard993/love-typescript-definitions/wiki/Require-Paths)
 * [Using Json](Using-JSON)
+
+**Technical**
+* [Require Paths](Require-Paths)
+* [Iterating](Iterations)
+    * [key/value pairs](Iterations#user-content-iterate-through-an-objects-keys-and-values)
+    * [arrays](Iterations#user-content-iterate-over-an-array)
+    * [coroutines](Iterations#user-content-iterate-over-a-coroutine)
 
 **TypeScript**
 
