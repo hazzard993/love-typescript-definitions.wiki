@@ -17,6 +17,7 @@
 * [Self Parameter???](https://github.com/TypeScriptToLua/TypeScriptToLua/wiki/Functions-and-the-%60self%60-Parameter)
 * [Require Paths](Require-Paths)
 * [Arrays](Difference-Reference#arrays)
+* [Unit testing with Busted](https://github.com/hazzard993/busted-tstl)
 * [Iterating](Iterations)
     * [key/value pairs](Iterations#user-content-iterate-through-an-objects-keys-and-values)
     * [arrays](Iterations#user-content-iterate-over-an-array)
