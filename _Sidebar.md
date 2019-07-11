@@ -5,7 +5,7 @@
     * [package.json](https://github.com/hazzard993/love-typescript-definitions/wiki/package.json)
     * [tsconfig.json](https://github.com/hazzard993/love-typescript-definitions/wiki/tsconfig.json)
 
-**Writing TypeScript for LÖVE 2D**
+**General TypeScript for LÖVE 2D**
 
 * [Classes](Classes)
 * [Type Safe Shaders](Type-Safe-Shaders)
