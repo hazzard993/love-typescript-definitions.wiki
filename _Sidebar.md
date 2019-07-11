@@ -1,9 +1,8 @@
 * [Home](Home)
 
 **Getting Started**
-* [Getting Started](https://github.com/hazzard993/love-typescript-definitions/wiki/Getting-Started) building and running
-    * [package.json](https://github.com/hazzard993/love-typescript-definitions/wiki/package.json)
-    * [tsconfig.json](https://github.com/hazzard993/love-typescript-definitions/wiki/tsconfig.json)
+* [package.json](https://github.com/hazzard993/love-typescript-definitions/wiki/package.json)
+* [tsconfig.json](https://github.com/hazzard993/love-typescript-definitions/wiki/tsconfig.json)
 
 **General TypeScript for LÖVE 2D**
 
