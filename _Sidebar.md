@@ -10,13 +10,13 @@
 * [Classes](Classes)
 * [Type Safe Shaders](Type-Safe-Shaders)
 * [Returning Multiple Values](Returning-Multiple-Values)
-* [Arrays](https://github.com/hazzard993/love-typescript-definitions/wiki/Difference-Reference#arrays)
 * [Modules](https://github.com/hazzard993/love-typescript-definitions/wiki/Modules)
 * [Using Json](Using-JSON)
 
 **Technical**
 * [Yarn Dependency Resolution](Yarn-dependency-resolution)
 * [Require Paths](Require-Paths)
+* [Arrays](Difference-Reference#arrays)
 * [Iterating](Iterations)
     * [key/value pairs](Iterations#user-content-iterate-through-an-objects-keys-and-values)
     * [arrays](Iterations#user-content-iterate-over-an-array)
