@@ -1,25 +1,34 @@
-**Import as**
-```ts
-// source
-import * as hello from "module";
-```
-```lua
--- transpiled
-local hello = require("module")
-```
-`module` can be a `ts` or a `d.ts` file.
+TypeScript uses relative paths to import modules. You can use the `--baseUrl` option to get around this but it transform to the same behaviour.
 
-**Selective import**
-```ts
-// source
-import { a, b } from "module";
-```
-```lua
--- transpiled. unpacks what it receives
-local module0 = require("module")
-local a = module0.a
-local b = module0.b
-```
-Note that if `module` was implemented for Lua, it needs to return a table with the keys `a` and `b`.
+**Import Statements**
 
-[Typescript documentation of Exports](https://www.typescriptlang.org/docs/handbook/modules.html)
+| Statement | Description |
+| - | - |
+| `import * as m from "./m";` | Imports all members of "m" and puts them in a variable named "m" |
+| `import "./m";` | Imports all functions from "m" into the current scope. |
+| `import { x } from "./m";` | Imports member "x" from "m". |
+| `import { x as y } from "./m";` | Imports member "x" from "m" and calls it "y". |
+| `import x from "./m";` | Imports the default value from "m" as "x" |
+
+**Relative Import**
+
+```diff
+  lib.ts
++ main.ts
++ module.ts
+```
+
+```ts
+import * as mod from "./module";
+```
+
+```diff
+  lib/
++   lib.ts
++ main.ts
+  module.ts
+```
+
+```ts
+import * as mod from "./lib/lib";
+```
