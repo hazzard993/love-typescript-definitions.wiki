@@ -7,7 +7,6 @@
 **General TypeScript for LÖVE 2D**
 
 * [Classes](Classes)
-* [Self Parameter???](https://github.com/TypeScriptToLua/TypeScriptToLua/wiki/Functions-and-the-%60self%60-Parameter)
 * [Type Safe Shaders](Type-Safe-Shaders)
 * [Returning Multiple Values](Returning-Multiple-Values)
 * [Modules](https://github.com/hazzard993/love-typescript-definitions/wiki/Modules)
@@ -15,6 +14,7 @@
 
 **Technical**
 * [Yarn Dependency Resolution](Yarn-dependency-resolution)
+* [Self Parameter???](https://github.com/TypeScriptToLua/TypeScriptToLua/wiki/Functions-and-the-%60self%60-Parameter)
 * [Require Paths](Require-Paths)
 * [Arrays](Difference-Reference#arrays)
 * [Iterating](Iterations)
