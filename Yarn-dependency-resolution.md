@@ -2,7 +2,7 @@ It is possible to use [Yarn](https://yarnpkg.com) to add, remove and configure d
 
 All dependencies are installed to a _node\_modules_ folder which should be added to _.gitignore_ if being used.
 
-All dependencies are stored in _package.json_ and _yarn.lock_ which will be used if a collaborator wants to install all the dependencies you used. So this will need to be included with a project.
+All dependency information stored in _package.json_ and _yarn.lock_ which will be used if a collaborator wants to install all the dependencies you used. So this will need to be included with a project.
 
 | Command | Description |
 | - | - |
