@@ -16,6 +16,7 @@
 * [Using Json](Using-JSON)
 
 **Technical**
+* [Yarn Dependency Resolution](Yarn-dependency-resolution)
 * [Require Paths](Require-Paths)
 * [Iterating](Iterations)
     * [key/value pairs](Iterations#user-content-iterate-through-an-objects-keys-and-values)
