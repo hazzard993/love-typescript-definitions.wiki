@@ -8,6 +8,7 @@
 
 * [Classes](Classes)
 * [Type Safe Shaders](Type-Safe-Shaders)
+* [Type Safe Packing](Packing-and-Unpacking)
 * [Returning Multiple Values](Returning-Multiple-Values)
 * [Modules](https://github.com/hazzard993/love-typescript-definitions/wiki/Modules)
 * [Using Json](Using-JSON)
